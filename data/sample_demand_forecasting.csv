@@ -1,0 +1,10 @@
+Product ID,Date,Store ID,Sales Quantity,Price,Promotions,Seasonality Factors,External Factors,Demand Trend,Customer Segments
+1,2024-01-01,1,52.3,45.2,No,None,None,Increasing,Regular
+1,2024-01-02,1,48.7,45.2,No,None,Weather,Increasing,Regular
+1,2024-01-03,1,55.1,45.2,Yes,None,None,Increasing,Premium
+2,2024-01-01,2,41.8,55.8,No,Holiday,None,Decreasing,Budget
+2,2024-01-02,2,39.2,55.8,No,None,Economic Indicator,Decreasing,Budget
+2,2024-01-03,2,43.5,55.8,No,None,None,Decreasing,Regular
+3,2024-01-01,3,67.4,65.3,No,None,None,Increasing,Premium
+3,2024-01-02,3,71.2,65.3,Yes,None,Weather,Increasing,Premium
+3,2024-01-03,3,69.8,65.3,No,None,None,Increasing,Regular
